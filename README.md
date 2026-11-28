@@ -1,16 +1,18 @@
-## Hi there 👋
+# Hi, I'm Thaison
 
-<!--
-**ThaisonSaunders/ThaisonSaunders** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Cybersecurity grad (B.S. Cybersecurity and Information Assurance, WGU) based in Calgary, focused on blue-team work: monitoring, detection, and building secure infrastructure from the ground up.
 
-Here are some ideas to get you started:
+## Certifications
+- CompTIA Security+, Network+, PenTest+, Data+, A+
+- ITIL 4 Foundation
+- LPI Linux Essentials
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## What I'm building
+- **Home lab:** Proxmox VE on a Beelink mini PC for Linux, networking, and security labs
+- **Secure and Private Setup:** a step-by-step series hardening my own PC, network, and accounts (Pi-hole with encrypted DNS, password manager and 2FA, VPN, VLANs, backups)
+- **Coming later:** a NOC-style MSP lab with monitoring, alerting, and ticketing
+
+## Tools I work with
+Linux, Bash, PowerShell, Python, SQL, Proxmox, Microsoft Sentinel (KQL), Microsoft Defender, M365 and Azure AD, Wireshark, VoIP (3CX, Asterisk)
+
+Each project here is documented with what I built, what broke, and how I fixed it.
