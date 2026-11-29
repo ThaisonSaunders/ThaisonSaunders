@@ -1,6 +1,6 @@
 # Hi, I'm Thaison
 
-Cybersecurity grad (B.S. Cybersecurity and Information Assurance, WGU) based in Calgary, focused on blue-team work: monitoring, detection, and building secure infrastructure from the ground up.
+Cybersecurity grad (B.S. Cybersecurity and Information Assurance, WGU), focused on blue-team work: monitoring, detection, and building secure infrastructure from the ground up.
 
 ## Certifications
 - CompTIA Security+, Network+, PenTest+, Data+, A+
