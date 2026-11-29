@@ -7,7 +7,7 @@ Cybersecurity grad (B.S. Cybersecurity and Information Assurance, WGU) based in 
 - ITIL 4 Foundation
 - LPI Linux Essentials
 
-## What I'm building
+## What I'm building (I am currently rebuilding and redocumenting all my projects)
 - **Home lab:** Proxmox VE on a Beelink mini PC for Linux, networking, and security labs
 - **Secure and Private Setup:** a step-by-step series hardening my own PC, network, and accounts (Pi-hole with encrypted DNS, password manager and 2FA, VPN, VLANs, backups)
 - **Coming later:** a NOC-style MSP lab with monitoring, alerting, and ticketing
