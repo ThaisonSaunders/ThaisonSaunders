@@ -3,9 +3,11 @@
 Cybersecurity grad (B.S. Cybersecurity and Information Assurance, WGU), focused on blue-team work: monitoring, detection, and building secure infrastructure from the ground up.
 
 ## Certifications
-- CompTIA Security+, Network+, PenTest+, Data+, A+
+- CompTIA Security+, Network+ (N10-009), PenTest+ (PT0-003), Data+ (DA0-002)
+- CompTIA A+ (Core 1 and Core 2)
 - ITIL 4 Foundation
 - LPI Linux Essentials
+- Mastercard certificate
 
 ## What I'm building
 I am rebuilding and redocumenting these projects so each repo shows what I built, what broke, and how I fixed it.
