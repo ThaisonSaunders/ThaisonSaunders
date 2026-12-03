@@ -17,6 +17,6 @@ I am rebuilding and redocumenting these projects so each repo shows what I built
 - **Coming later:** a NOC-style MSP lab with monitoring, alerting, and ticketing
 
 ## Tools I work with
-Linux, Bash, PowerShell, Python, SQL, Proxmox, Microsoft Sentinel (KQL), Microsoft Defender, M365 and Azure AD, Wireshark, VoIP (3CX, Asterisk)
+Linux, Bash, PowerShell, Python, SQL, Proxmox, Microsoft Sentinel (KQL), Microsoft Defender, M365 and Azure AD, Wireshark, VoIP (3CX, Asterisk), Wazuh, Suricata
 
 Each project here is documented with what I built, what broke, and how I fixed it.
