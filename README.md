@@ -7,7 +7,7 @@ Cybersecurity grad (B.S. Cybersecurity and Information Assurance, WGU), focused 
 - CompTIA A+ (Core 1 and Core 2)
 - ITIL 4 Foundation
 - LPI Linux Essentials
-- Mastercard Cybersecurity certificate
+- Mastercard Cybersecurity Certificate
 
 ## What I'm building
 I am rebuilding and redocumenting these projects so each repo shows what I built, what broke, and how I fixed it.
